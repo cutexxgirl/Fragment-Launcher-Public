@@ -46,10 +46,6 @@
 ## 🖼️ Скриншоты
 
 <p align="center">
-  <i>Скриншоты появятся здесь позже</i>
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/cutexxgirl/Fragment-Launcher-Public/main/assets/screenshot1.png" alt="Screenshot 1" width="45%">
   <img src="https://raw.githubusercontent.com/cutexxgirl/Fragment-Launcher-Public/main/assets/screenshot2.png" alt="Screenshot 2" width="45%">
 </p>
